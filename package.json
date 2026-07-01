@@ -1,0 +1,14 @@
+{
+  "name": "tg-auto-sender",
+  "version": "1.0.0",
+  "description": "Telegram Multi-Token Auto Sender with Web UI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "node-fetch": "^2.7.0"
+  }
+}
